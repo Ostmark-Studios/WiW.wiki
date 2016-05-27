@@ -1,1 +1,1 @@
-Welcome to the WiW wiki!
+Tach jesacht!
