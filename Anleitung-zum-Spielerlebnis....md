@@ -1,0 +1,5 @@
+Die Einsichtnahme in die Prozesse und Entscheidungskonstellationen der Geschichte bis in die Gegenwart ermöglicht die geordnete Abstandnahme von falsch programmierten emotionalen Erwartungsmustern, natürlich zum Zwecke der Niederen Bereicherung. Die Art der Veröffentlichung ermöglicht die präventive Vermeidung von Gewalt in jedweder Hinsicht, die von in Schein heiligen Kirchen gemachten Perversion der Ursprünglichkeit, die sie glaubt vertreten zu können. Dieser Glaube ist endlich - dank Berechenbarkeit im Absolut. 
+
+Deren "Erfolg" basiert auf der erzwungenen falschen Aufmerksamkeit auf Proklamate der Heimtücke, die in sich immer nur Mogelpackungen waren und sind. Formuliert in unzähligen falschen Absichtserklärungen, um eine Zuspitzung der Situation als Geschick deklariert zu verkaufen. Deren Gesetze noch nichteinmal zu einer Empfehlung für Suizidale geeignet sind, mag sich nun manch Zauberlehrling fragen, wo und was wie zu ändern sei. 
+
+Es ist an Euch, zu überdenken, wie die gewonnene Zeit aus der Erkenntnis dem entgegenzukommen vermag.
